@@ -55,7 +55,7 @@ title: "Presentations"
 
 ## Poster Presentations
 
-1. **Baryon number fluctuations in (1+1)-dimensional expanging fluids**
+1. **Baryon number fluctuations in (1+1)-dimensional expanging fluids**   
    ATHIC 2026. Shanghi, China. November 7, 2026.
 
 1. **Rapidity scan with DCCI at LHC energy**  
