@@ -29,9 +29,9 @@ Department of Physics, Zhejiang University, China.
 
 - I gave a plenary talk at ATHIC2026 titled “Exploring High-Energy Nuclear Collisions with Hydro-based Event Generators.”
 
-- We posted our paper “Probing nuclear deformation through global $\Lambda$ polarization in U+U collisions at HIAF” on arXiv: [arXiv:2611.00613](https://arxiv.org/abs/2611.00613).
+- We posted our paper “Probing nuclear deformation through global $\Lambda$ polarization in U+U collisions at HIAF” on arXiv: [2611.00613](https://arxiv.org/abs/2611.00613).
 
-- We posted our paper “Rapidity-dependent charge dynamics in high-energy nuclear collisions from dynamical core-corona initialization” on arXiv: [arXiv:2610.05042](https://arxiv.org/abs/2610.05042).
+- We posted our paper “Rapidity-dependent charge dynamics in high-energy nuclear collisions from dynamical core-corona initialization” on arXiv: [2610.05042](https://arxiv.org/abs/2610.05042).
 
 ## Research Interests
 
