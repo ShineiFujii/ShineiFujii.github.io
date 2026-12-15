@@ -74,6 +74,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="profile-layout.css">
@@ -147,13 +176,26 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="profile">
+<div class="profile-picture">
 <p><img src="picture/picture.png" class="profile-photo" width="240" alt="Shin-ei Fujii"></p>
+<div style="width: 240px; max-width: 100%; font-size: 1.0rem; color: #666; margin-top: 0.4rem; text-align: center;">
+<p>Plenary talk at ATHIC2026</p>
+</div>
+</div>
 <section id="theoretical-nuclear-physicist-phd-in-physics" class="level2 unnumbered profile-intro">
 <h2 class="unnumbered anchored" data-anchor-id="theoretical-nuclear-physicist-phd-in-physics">Theoretical nuclear physicist<br>PhD in Physics</h2>
 <p>I am a postdoctoral fellow at the Zhejiang Institute of Modern Physics, Department of Physics, Zhejiang University, China.</p>
 <p><a href="./publications.html" class="btn btn-outline-primary">Publications</a> <a href="./presentations.html" class="btn btn-outline-primary">Presentations</a> <a href="./about.html" class="btn btn-outline-primary">Career &amp; Education</a></p>
 </section>
 </div>
+<section id="news" class="level2">
+<h2 class="anchored" data-anchor-id="news">News</h2>
+<ul>
+<li><p>I gave a plenary talk at ATHIC2026 titled “Exploring High-Energy Nuclear Collisions with Hydro-based Event Generators.”</p></li>
+<li><p>We posted our paper “Probing nuclear deformation through global <span class="math inline">\(\Lambda\)</span> polarization in U+U collisions at HIAF” on arXiv: <a href="https://arxiv.org/abs/2611.00613">arXiv:2611.00613</a>.</p></li>
+<li><p>We posted our paper “Rapidity-dependent charge dynamics in high-energy nuclear collisions from dynamical core-corona initialization” on arXiv: <a href="https://arxiv.org/abs/2610.05042">arXiv:2610.05042</a>.</p></li>
+</ul>
+</section>
 <section id="research-interests" class="level2">
 <h2 class="anchored" data-anchor-id="research-interests">Research Interests</h2>
 <ul>
